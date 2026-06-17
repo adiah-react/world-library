@@ -1,0 +1,47 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cinzel:wght@400;600;700&family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-archive-bg: #1a1410;
+  --color-archive-gold: #c4a35a;
+  --color-archive-burgundy: #6b2d3e;
+  --color-archive-text: #e8dcc8;
+  --color-archive-parchment: #f4e4c1;
+  --color-archive-cream: #faf6f0;
+  --color-archive-journal: #f5f0e1;
+  --color-archive-darkbrown: #2d221b;
+
+  --font-cinzel: "Cinzel", serif;
+  --font-lora: "Lora", serif;
+  --font-fell: "IM Fell English", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-caveat: "Caveat", cursive;
+  --font-inter: "Inter", sans-serif;
+  --background-image-parchment-texture: url("https://www.transparenttextures.com/patterns/aged-paper.png");
+}
+
+body {
+  background-color: #1a1410;
+  color: #e8dcc8;
+  font-family: "Lora", serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for the library feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1410;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a2a20;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c4a35a;
+}
