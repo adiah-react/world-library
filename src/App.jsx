@@ -1,5 +1,6 @@
 import { createTheme, CssBaseline, ThemeProvider } from "@mui/material";
 import { BrowserRouter as Router } from "react-router-dom";
+import LibraryHeader from "./components/LibraryHeader";
 import { AuthProvider } from "./contexts/AuthContext";
 
 const darkTheme = createTheme({
@@ -58,7 +59,9 @@ export function App() {
       <CssBaseline />
       <AuthProvider>
         <Router>
-          <div className="min-h-screen flex flex-col bg-archive-bg"></div>
+          <div className="min-h-screen flex flex-col bg-archive-bg">
+            <LibraryHeader />
+          </div>
         </Router>
       </AuthProvider>
     </ThemeProvider>
