@@ -1,7 +1,8 @@
 import { createTheme, CssBaseline, ThemeProvider } from "@mui/material";
-import { BrowserRouter as Router, Routes } from "react-router-dom";
+import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
 import LibraryHeader from "./components/LibraryHeader";
 import { AuthProvider } from "./contexts/AuthContext";
+import LibraryHome from "./pages/LibraryHome";
 
 const darkTheme = createTheme({
   palette: {
@@ -62,7 +63,9 @@ export function App() {
           <div className="min-h-screen flex flex-col bg-archive-bg">
             <LibraryHeader />
             <main className="flex-grow">
-              <Routes></Routes>
+              <Routes>
+                <Route path="/" element={<LibraryHome />} />
+              </Routes>
             </main>
           </div>
         </Router>
