@@ -1,5 +1,5 @@
 import { createTheme, CssBaseline, ThemeProvider } from "@mui/material";
-import { BrowserRouter as Router } from "react-router-dom";
+import { BrowserRouter as Router, Routes } from "react-router-dom";
 import LibraryHeader from "./components/LibraryHeader";
 import { AuthProvider } from "./contexts/AuthContext";
 
@@ -61,6 +61,9 @@ export function App() {
         <Router>
           <div className="min-h-screen flex flex-col bg-archive-bg">
             <LibraryHeader />
+            <main className="flex-grow">
+              <Routes></Routes>
+            </main>
           </div>
         </Router>
       </AuthProvider>
